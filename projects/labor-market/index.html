@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Labor demand and supply case study — Zoe Tsai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#FAFAF7;--ink:#1C2431;--soft:#5B6472;--line:#E3E4DE;--blue:#3457A6;--purple:#4F3A6E;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'IBM Plex Sans',sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:16px;}
+  main,nav div{max-width:760px;margin:0 auto;padding:0 24px;}
+  nav{border-bottom:1px solid var(--line);padding:16px 0;font-size:14.5px;}
+  a{color:var(--blue);}
+  h1,h2{font-family:'Fraunces',serif;font-weight:600;line-height:1.2;letter-spacing:-.01em;}
+  h1{font-size:clamp(30px,5vw,42px);margin:48px 0 14px;}
+  h2{font-size:23px;margin:44px 0 12px;}
+  p{margin-bottom:14px;}
+  .meta{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--soft);}
+  .answer{border-left:3px solid var(--blue);padding-left:18px;margin:26px 0;font-size:18px;}
+  figure{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin:20px 0;}
+  figure img{width:100%;height:auto;display:block;}
+  figure strong{display:block;margin-bottom:12px;}
+  figcaption{font-size:13.5px;color:var(--soft);margin-top:10px;}
+  ul,ol{padding-left:22px;margin-bottom:14px;} li{margin-bottom:7px;}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 72px;}
+  .links a{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--ink);text-decoration:none;border:1px solid var(--ink);border-radius:99px;padding:9px 16px;}
+  .links a:hover,.links a:focus-visible{background:var(--ink);color:var(--paper);}
+</style>
+</head>
+<body>
+<nav><div><a href="../../index.html#projects">← Zoe Tsai, all projects</a></div></nav>
+<main>
+  <h1>Who fills the jobs in Taiwan's electronics industry?</h1>
+  <p class="meta">Exploratory data analysis · Course project · Python, pandas, Excel · Oct–Dec 2024</p>
+
+  <p class="answer">Migrant workers averaged 11% of employees and new graduates under 1%. Both groups are small next to an industry of about 600,000 people, so I see their limited scale as a possible source of the labor shortage.</p>
+
+  <h2>Business context</h2>
+  <p>Electronic components is Taiwan's largest manufacturing sub-industry by output, and unfilled jobs can limit its growth. Before choosing a response, workforce planners need a clear picture of where demand comes from and who supplies the labor. This project explores those relationships. It does not test causes.</p>
+
+  <h2>1. Choosing the industry</h2>
+  <p>I designed a screening index to compare economic weight with labor shortage:</p>
+  <p><strong>Index = share of output ÷ vacancy rate</strong></p>
+  <p>A high value means a lot of economic output rests on each point of unfilled jobs. I applied it in two steps. Manufacturing ranked first among the main sectors in both 2022 and 2023. Within manufacturing, electronic components ranked first of 26 sub-industries.</p>
+  <figure>
+    <strong>Electronic components scores highest on the screening index</strong>
+    <img src="images/1_screening_index.png" alt="Bar chart of the screening index for the top six manufacturing sub-industries. Electronic components is highest at 13.0, followed by petroleum and coal at 7.5.">
+    <figcaption>Share of manufacturing output (%) divided by average vacancy rate (%), top six of 26 sub-industries.</figcaption>
+  </figure>
+
+  <h2>2. How vacancies relate to talent demand</h2>
+  <p>The two trends do not match. In 2021, for example, vacancies rose 54% while talent demand grew 3.1%. Factors other than industry growth also shape vacancies.</p>
+  <figure>
+    <strong>Vacancies do not follow talent demand</strong>
+    <img src="images/2_vacancies_vs_demand.png" alt="Two bar charts, 2014 to 2023. Vacancies in thousands: 26.4 in 2014, 15.9 in 2020, 24.6 in 2021, 14.5 in 2023. Talent demand in thousands: 617, 650, 670 and 645 in the same years.">
+    <figcaption>Electronic components industry, 2014–2023. Both charts start at zero.</figcaption>
+  </figure>
+
+  <h2>3. Who supplies the labor</h2>
+  <p>I split employees into three groups. How to read the result depends on how each group is defined:</p>
+  <ul>
+    <li><strong>Migrant workers</strong> are an official count.</li>
+    <li><strong>New graduates</strong> are my estimate: graduates with labor insurance in all manufacturing, multiplied by this industry's share of manufacturing jobs.</li>
+    <li><strong>Other workers</strong> are everyone left over, including graduates of other fields and older workers.</li>
+  </ul>
+  <p>New graduates looked surprisingly few, so I questioned the definition. Counting graduates from the past ten years gives roughly 30,000 to 40,000 people, about ten times more. Even then, the group stays below the 60,000 to 75,000 migrant workers.</p>
+  <figure>
+    <strong>Migrant workers and new graduates are a small part of the workforce</strong>
+    <img src="images/3_workforce_mix.png" alt="Bar chart of average share of employees: other workers 88.1%, migrant workers 11.3%, new graduates 0.6%.">
+    <figcaption>Average share of employees, 2014–2023. "Other" is everyone else, including graduates of other fields and older workers.</figcaption>
+  </figure>
+
+  <h2>4. Which jobs stay open</h2>
+  <figure>
+    <strong>Operators and technicians made the top three every year</strong>
+    <img src="images/4_top_vacancy_roles.png" alt="Bar chart. Craft workers and machine operators 10 of 10 years, technicians and associate professionals 10 of 10, service and sales workers 9 of 10, professionals 1 of 10.">
+    <figcaption>Years each group appeared in the top three for vacancies, 2014–2023. The survey covers all industry and services, not electronics alone.</figcaption>
+  </figure>
+
+  <h2>What the data suggests</h2>
+  <ul>
+    <li><strong>Supply is narrow.</strong> Migrant workers and graduates entering from the field are both small groups, which leaves the industry relying on everyone else.</li>
+    <li><strong>Vocational training is worth exploring.</strong> Operators and technicians are in the top vacancies every year, and vocational schools train for these roles.</li>
+  </ul>
+
+  <h2>Limits</h2>
+  <ul>
+    <li>This is exploratory work on national, yearly data. A small share does not prove that a group causes the shortage.</li>
+    <li>The data has no separate count of vocational graduates, so that point is my interpretation.</li>
+    <li>I estimated new graduates from the industry's share of manufacturing jobs, because no direct figure was available.</li>
+  </ul>
+
+  <div class="links">
+    <a href="https://github.com/Zoetsa/Zoetsa.github.io/blob/main/projects/labor-market/analysis.py">Python code ↗</a>
+    <a href="https://github.com/Zoetsa/Zoetsa.github.io/blob/main/projects/labor-market/original_notebook_2024.ipynb">Original notebook ↗</a>
+    <a href="data.xlsx">Data (Excel)</a>
+  </div>
+</main>
+</body>
+</html>

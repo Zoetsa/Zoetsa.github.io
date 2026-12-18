@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Zoe Tsai — Business Analytics &amp; Product Strategy</title>
+<title>Zoe Tsai — Product Marketing &amp; Business Analytics</title>
 <!-- Google Fonts: Fraunces (headings), IBM Plex Sans (body text), IBM Plex Mono (labels/tags/dates) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -220,6 +220,7 @@
   .project.acc-blue{--accent:var(--blue);}
   .project.acc-coral{--accent:var(--coral);}
   .project.acc-teal{--accent:var(--teal);}
+  .project.acc-purple{--accent:var(--purple);}
   .project:last-child{margin-bottom:0;}
   .project-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
   .project h3{font-family:'Fraunces', serif;font-size:20px;font-weight:600;}
@@ -229,6 +230,13 @@
   .project li::before{content:"—";position:absolute;left:0;top:0;color:var(--accent, var(--ink));}
   .toolrow{display:flex;flex-wrap:wrap;gap:7px;}
   .tool{font-family:'IBM Plex Mono', monospace;font-size:11.5px;padding:3px 9px;background:var(--paper-deep);border-radius:4px;color:var(--ink-soft);}
+
+  .project-fig{float:right;width:42%;margin:14px 0 14px 28px;}
+  .project-fig img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px;}
+  .project-fig figcaption{font-size:12.5px;color:var(--ink-soft);margin-top:7px;}
+  .project::after{content:"";display:block;clear:both;}
+  .project li b{color:var(--ink);font-weight:600;}
+  .project-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
 
   /* ---------- leadership ---------- */
   .lead-list{border-top:1px solid var(--line);}
@@ -283,9 +291,12 @@
     .portrait-wrap{order:-1;margin-bottom:12px;}
     .portrait{width:150px;height:150px;}
     .write-grid{grid-template-columns:1fr;}
+    .project{padding:24px 22px;}
+    .project-meta{white-space:normal;}
+    .project-fig{float:none;width:100%;margin:16px 0 4px;}
     .lead-item{grid-template-columns:1fr;gap:4px;}
     header.hero{padding:64px 0 48px;}
-    nav .navlinks{gap:14px;}
+    nav .navlinks{gap:8px 14px;flex-wrap:wrap;}
   }
   @media (max-width:520px){
     .about-grid{grid-template-columns:1fr;}
@@ -309,6 +320,7 @@
     <ul class="navlinks">
       <li><a class="seclink" href="#about">About</a></li>
       <li><a class="seclink" href="#projects">Projects</a></li>
+      <li><a class="seclink" href="#experience">Experience</a></li>
       <li><a class="seclink" href="#leadership">Leadership</a></li>
       <li><a class="seclink" href="#writing">Writing</a></li>
     </ul>
@@ -329,19 +341,18 @@
 <!-- ============================================================
      HERO — name, positioning tags, color-key legend, one-line
      thesis (the two highlighted "mark" phrases), subline, and the
-     headshot photo (embedded as a base64 JPEG so the file stays
-     a single portable HTML — no separate image file to keep track of).
+     headshot photo (headshot.jpg, same folder as this file).
      ============================================================ -->
 <header class="hero">
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow">Aspiring Business Analyst &amp; Solution Architect</div>
+        <div class="eyebrow">Aspiring Product Marketing &amp; Business Analyst</div>
         <h1 class="name">Zoe Tsai</h1>
         <div class="tags">
-          <span class="tag c-purple">Solution Architect</span>
+          <span class="tag c-coral">Product Marketing Analytics</span>
           <span class="tag c-purple">Business Analytics</span>
-          <span class="tag c-coral">Product Marketing</span>
+          <span class="tag c-purple">Solution Architect</span>
           <span class="tag c-blue">Technology</span>
           <span class="tag c-teal">Venture Capital</span>
         </div>
@@ -352,10 +363,10 @@
           <span class="key"><i class="dot c-teal"></i>Human-centered growth</span>
         </div>
         <p class="thesis">Turning <span class="mark mk-blue">scattered data</span> into clear direction for <span class="mark mk-coral">products and markets</span>.</p>
-        <p class="hero-sub">Aspiring Business Analyst &amp; Solution Architect pursuing McGill's Master of Management in Analytics — bridging business needs with scalable technology solutions across data analytics, system design, and product strategy. Based between Taipei and Montreal.</p>
+        <p class="hero-sub">MMA candidate at McGill, using analytics to understand customers and markets, position products, and connect business needs with workable technology solutions. Based between Taipei and Montreal.</p>
       </div>
       <div class="portrait-wrap">
-        <img class="portrait" src="professional headshot.jpg" alt="Portrait of Zoe Tsai">
+        <img class="portrait" src="headshot.jpg" width="236" height="236" alt="Portrait of Zoe Tsai">
       </div>
     </div>
   </div>
@@ -371,9 +382,9 @@
     <div class="section-head"><span class="no">01</span><h2>About</h2></div>
     <div class="about-grid">
       <div class="about-copy">
-        <p>I operate at the intersection of <strong>data, tech, and market strategy</strong> — using analytics to guide what to build, how to architect scalable solutions, and where to invest.</p>
-        <p>My work runs in two directions: turning scattered data into technical &amp; product roadmaps, and positioning viable solutions for the right market. Across research projects and startup experience, I have delivered on both — from analyzing labor market dynamics to mapping competitive landscapes and validating product usability with real users.</p>
-        <p>I'm currently sharpening these capabilities as an <strong>MMA candidate at McGill's Desautels Faculty of Management</strong>. I love using data to bridge business problems with technology, and I'm eager to bring this balance — analytical rigor paired with solution design — to a team driving real impact.</p>
+        <p>I operate at the intersection of <strong>data, tech, and market strategy</strong> — using analytics to understand who a product is for, how to position it, and what to build next.</p>
+        <p>My work runs in two directions: turning scattered data into market and product insight, and positioning viable solutions for the right market. Across research projects and startup experience, I have delivered on both. For <a href="#experience">I-CHEF</a>, I ran competitor case analyses to inform its consumer market strategy. I have also analyzed Taiwan's labor market and tested products with senior users.</p>
+        <p>I'm currently sharpening these capabilities as an <strong>MMA candidate at McGill's Desautels Faculty of Management</strong>. I'm looking to start in product marketing analytics or business analytics, and to grow over time toward go-to-market strategy and business development.</p>
       </div>
       <div class="timeline">
         <div class="timeline-item">
@@ -393,29 +404,144 @@
 
 <!-- ============================================================
      PROJECTS — one <article class="project"> per project.
-     Each has an acc-blue / acc-coral / acc-teal class controlling its
+     Each has an acc-blue / acc-coral / acc-purple / acc-teal class controlling its
      left-border color (meaningful: matches the project's dominant
-     nature — data/tech, business/people, or human-centered product).
+     nature — data/tech, business/people, where they meet, or human-centered product).
      Add a new project by copying an <article> block and its acc-* class.
      ============================================================ -->
 <section id="projects">
   <div class="wrap">
     <div class="section-head"><span class="no">02</span><h2>Projects</h2></div>
 
-    <article class="project acc-blue">
+    <article class="project acc-purple">
       <div class="project-top">
-        <h3>Labor Market Analytics Project</h3>
-        <span class="project-meta">Data Analytics · Course Project · Oct–Dec 2024</span>
+        <h3>CommonGround — AI Alignment Assistant</h3>
+        <span class="project-meta">Solo Project · Nebius × NVIDIA Global AI Hackathon · Oct 2026</span>
       </div>
+      <figure class="project-fig">
+        <a href="https://github.com/Zoetsa/commonground"><img src="images/commonground.png" alt="CommonGround start screen showing four steps: deconstruct, clarify, plan and align, communicate and check" loading="lazy"></a>
+        <figcaption>The app's start screen and its four user steps.</figcaption>
+      </figure>
       <ul>
-        <li>Analyzed structural labor shortages in Taiwan's electronic components industry using multi-year economic and workforce datasets.</li>
-        <li>Applied Python and Excel for data cleaning, analysis, and visualization to surface labor supply–demand patterns.</li>
-        <li>Translated analytical findings into industry and policy insight connecting workforce challenges to business strategy.</li>
+        <li>Built an AI assistant that helps product, project, and solutions teams turn unclear requests into one shared agreement between business and technical stakeholders.</li>
+        <li>Designed a six-step flow that flags ambiguity and hidden assumptions, asks clarifying questions, and drafts communication for each audience.</li>
+        <li>Put trust into the product logic: every requirement is traced to its source, and people review each assumption before anything is shared.</li>
       </ul>
       <div class="toolrow">
-        <span class="tool">Python</span><span class="tool">Excel</span><span class="tool">Data Visualization</span>
+        <span class="tool">Python</span><span class="tool">Streamlit</span><span class="tool">LLM Workflow Design</span><span class="tool">NVIDIA Nemotron</span>
+      </div>
+      <div class="project-links">
+        <a class="btn" href="https://commonground-ai.streamlit.app/" target="_blank" rel="noopener">Live demo ↗</a>
+        <a class="btn" href="https://youtu.be/BepdhSJ9Ee8" target="_blank" rel="noopener">Video ↗</a>
+        <a class="btn" href="https://github.com/Zoetsa/commonground" target="_blank" rel="noopener">Code ↗</a>
       </div>
     </article>
+
+    <article class="project acc-blue">
+      <div class="project-top">
+        <h3>Who Fills the Jobs in Taiwan's Electronics Industry?</h3>
+        <span class="project-meta">Exploratory Data Analysis · Course Project · Oct–Dec 2024</span>
+      </div>
+      <figure class="project-fig">
+        <a href="projects/labor-market/index.html"><img src="projects/labor-market/images/2_vacancies_vs_demand.png" alt="Bar charts for 2014 to 2023: vacancies jump in 2021 while talent demand barely changes" loading="lazy"></a>
+        <figcaption>Vacancies and talent demand do not follow the same trend.</figcaption>
+      </figure>
+      <ul>
+        <li><b>Problem:</b> How do labor demand, supply and vacancies relate in Taiwan's largest manufacturing sub-industry?</li>
+        <li><b>Method:</b> Designed an index, share of output ÷ vacancy rate, to choose the industry. Then explored ten years of official labor data in Python.</li>
+        <li><b>Finding:</b> Migrant workers averaged 11% of employees and new graduates under 1%. Their limited scale is a possible source of the shortage. Graduates are estimated, so I tested a wider definition too, and the group still stayed smaller than migrant workers.</li>
+      </ul>
+      <div class="toolrow">
+        <span class="tool">Python</span><span class="tool">pandas</span><span class="tool">Excel</span><span class="tool">Data Visualization</span>
+      </div>
+      <div class="project-links">
+        <a class="btn" href="projects/labor-market/index.html">Case study</a>
+        <a class="btn" href="https://github.com/Zoetsa/Zoetsa.github.io/tree/main/projects/labor-market" target="_blank" rel="noopener">Code and data ↗</a>
+      </div>
+    </article>
+
+    <article class="project acc-purple">
+      <div class="project-top">
+        <h3>AI-Assisted Data Quality Monitoring — Rio Tinto Capstone</h3>
+        <span class="project-meta">UI/UX Designer · McGill MMA Capstone · Sep 2026–Present</span>
+      </div>
+      <ul>
+        <li><b>Problem:</b> Rio Tinto's Technical Services Atlantic team needs to spot and explain quality problems in industrial time-series data.</li>
+        <li><b>My role:</b> Designing the dashboard and AI assistant so that data scientists, reliability advisors and process engineers can read data health scores and prioritize alerts.</li>
+        <li><b>Approach:</b> The assistant frames sensor issues in plain language. I also contribute to the logic of automated checks for gaps, lost signals, drift and calibration bias on Databricks.</li>
+        <li><b>Status:</b> In progress. Client work, so code and screens are not public.</li>
+      </ul>
+      <div class="toolrow">
+        <span class="tool">UI/UX Design</span><span class="tool">Databricks</span><span class="tool">Data Quality</span><span class="tool">AI Assistant Design</span>
+      </div>
+    </article>
+
+    <article class="project acc-teal">
+      <div class="project-top">
+        <h3>Tout Autour — Learn French from the Street</h3>
+        <span class="project-meta">Individual Project · McGill MGSC 673 · Dec 2026</span>
+      </div>
+      <figure class="project-fig">
+        <a href="https://github.com/Zoetsa/tout-autour"><img src="images/tout-autour.jpg" alt="Street photo of a Montréal trash bin, boxed and labelled une poubelle, 94 percent" loading="lazy"></a>
+        <figcaption>The model names a trash bin in French, with 94% confidence.</figcaption>
+      </figure>
+      <ul>
+        <li><b>Problem:</b> Learners in Montréal walk past useful French words every day without knowing them.</li>
+        <li><b>Method:</b> Took and labelled my own street photos, then fine-tuned a small object detector on 11 local objects and built a browser app around it.</li>
+        <li><b>Finding:</b> Validation mAP50 reached 0.65, against 0.07 when trained from scratch. It fell to 0.29 on new streets, mainly because of shop signs.</li>
+        <li><b>Next:</b> Collect more varied photos (night, snow, other neighborhoods), balance rare objects, and add text detection so the app can read French signs.</li>
+      </ul>
+      <div class="toolrow">
+        <span class="tool">Python</span><span class="tool">YOLO</span><span class="tool">Deep Learning</span><span class="tool">React</span>
+      </div>
+      <div class="project-links">
+        <a class="btn" href="https://github.com/Zoetsa/tout-autour" target="_blank" rel="noopener">Code ↗</a>
+        <a class="btn" href="https://github.com/Zoetsa/tout-autour/blob/main/report/Tout_Autour_Final_Report_Jou-En_Tsai.pdf" target="_blank" rel="noopener">Report ↗</a>
+      </div>
+    </article>
+
+    <article class="project acc-blue">
+      <div class="project-top">
+        <h3>CardQuery — Plain-Language Card Search</h3>
+        <span class="project-meta">Data Cleaning · Team of 7 · McGill INSY 684 · Nov–Dec 2026</span>
+      </div>
+      <figure class="project-fig">
+        <a href="https://github.com/TonyTran03/CardQuery/tree/main/catalog"><img src="images/cardquery-cleaning.png" alt="Table of cleaning rules: text HP becomes a number, a full release date becomes a year, a missing value stays blank, a duplicate ID is rejected" loading="lazy"></a>
+        <figcaption>Examples of the cleaning rules I built.</figcaption>
+      </figure>
+      <ul>
+        <li><b>Problem:</b> The team's search app needed one reliable card dataset that the model, API and website could all share.</li>
+        <li><b>My role:</b> Built the Python pipeline that pulls raw records from an API, cleans and validates eight fields, and rejects duplicates and invalid values. I also wrote its tests.</li>
+        <li><b>Result:</b> A clean catalog of 517 cards from five sets, used across the team's app.</li>
+      </ul>
+      <div class="toolrow">
+        <span class="tool">Python</span><span class="tool">Data Cleaning</span><span class="tool">REST API</span><span class="tool">Testing</span>
+      </div>
+      <div class="project-links">
+        <a class="btn" href="https://github.com/TonyTran03/CardQuery/tree/main/catalog" target="_blank" rel="noopener">My code ↗</a>
+        <a class="btn" href="https://github.com/TonyTran03/CardQuery" target="_blank" rel="noopener">Team repo ↗</a>
+      </div>
+    </article>
+
+    <article class="project acc-coral">
+      <div class="project-top">
+        <h3>Perfect Pair — ALDO Returns Hackathon</h3>
+        <span class="project-meta">Product &amp; UX Team Member · Top 5 of 48 Teams · Oct 2026</span>
+      </div>
+      <ul>
+        <li>Placed in the top 5 of 48 teams with an agentic AI prototype that resolves customer returns, supports store decisions, and investigates return patterns for ALDO.</li>
+        <li>Contributed business insights, including financial and business impact estimates, alongside product and UX work.</li>
+      </ul>
+      <div class="toolrow">
+        <span class="tool">Product &amp; UX</span><span class="tool">Business Impact Analysis</span><span class="tool">Agentic AI</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head"><span class="no">03</span><h2>Experience</h2></div>
 
     <article class="project acc-coral">
       <div class="project-top">
@@ -439,7 +565,7 @@
       </div>
       <ul>
         <li>Owned the full lifecycle of educational products for independent elderly users, from proposal to execution and reporting.</li>
-        <li>Designed 7 and tested 1 interactive games with 30 senior participants to validate usability and impact.</li>
+        <li>Designed 7 interactive games and tested one with 30 senior participants to validate usability and impact.</li>
         <li>Conducted user feedback analysis and market research to support business development and startup showcase events like Meet Taipei.</li>
       </ul>
       <div class="toolrow">
@@ -455,13 +581,13 @@
      ============================================================ -->
 <section id="leadership">
   <div class="wrap">
-    <div class="section-head"><span class="no">03</span><h2>Leadership &amp; Recognition</h2></div>
+    <div class="section-head"><span class="no">04</span><h2>Leadership &amp; Recognition</h2></div>
     <div class="lead-list">
       <div class="lead-item">
         <div class="yr">2023–2024</div>
         <div>
           <h4>President / Vice President, NTNU Project Management Club</h4>
-          <p>Oversee club recruitment, social media content, and corporate-partnered event programming.</p>
+          <p>Oversaw club recruitment, social media content, and corporate-partnered event programming.</p>
         </div>
       </div>
       <div class="lead-item">
@@ -488,7 +614,7 @@
      ============================================================ -->
 <section id="writing">
   <div class="wrap">
-    <div class="section-head"><span class="no">04</span><h2>Writing</h2></div>
+    <div class="section-head"><span class="no">05</span><h2>Writing</h2></div>
     <div class="write-grid">
       <div class="write-card">
         <div>
@@ -526,7 +652,7 @@
   <div class="wrap">
     <div>
       <h3>Let's talk.</h3>
-      <p>Open to business analytics &amp; product roles in Montreal — internships and full-time.</p>
+      <p>Open to product marketing analytics &amp; business analytics roles in Montreal — internships and full-time.</p>
     </div>
     <div class="footer-links">
       <a class="btn email-link" href="mailto:zoetsai4503@gmail.com">Email</a>
@@ -555,9 +681,6 @@
   //    mail app, if they have one set as default), AND copies the address
   //    to the clipboard with a small toast as a fallback — useful because
   //    mailto: silently does nothing if no default mail app is configured.
-  //    Note: mailto: is blocked inside Claude's in-chat preview sandbox for
-  //    security reasons — it only works once the file is opened in a real
-  //    browser tab (e.g. after downloading it).
   const toast = document.createElement('div');
   toast.className = 'copy-toast';
   toast.textContent = 'Email copied — zoetsai4503@gmail.com';
